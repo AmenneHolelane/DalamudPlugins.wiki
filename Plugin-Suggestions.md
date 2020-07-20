@@ -2,7 +2,7 @@ These are plugin ideas that have been suggested by the community, but were not t
 
 ***
 
-| Name | Explanation | who's Handling |
+| Name | Explanation | Claimant |
 |:-------------|:-------------|:-------------| 
 | WeakAuras | something with party lists and castbars |
 ||Inventory management plugin| Caraxi |
