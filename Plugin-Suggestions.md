@@ -2,10 +2,10 @@ These are plugin ideas that have been suggested by the community, but were not t
 
 ***
 
-| Name | Explanation|
-|:-------------|:-------------| 
+| Name | Explanation | claimant |
+|:-------------|:-------------|:-------------| 
 | WeakAuras | something with party lists and castbars |
-||Inventory management plugin|
+||Inventory management plugin| Caraxi |
 ||Override quest accept/complete sound effects using those from other expacs, like TitleEdit does with the title screen|
 ||Raelys's ffxivcollect but as a plugin|
 ||Plugin that notifies the user when someone targets them (lol)|
