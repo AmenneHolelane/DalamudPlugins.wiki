@@ -21,4 +21,4 @@ These are plugin ideas that have been suggested by the community, but were not t
 ||gpose filters, outside of gpose||
 ||Enhanced quest list||
 ||Garland Bell, but a plugin||
-||Graphics/UI Setting Presets (e.g. high graphics for screenshots, reduced settings for hunts/fates/eureka, hide UI elements, etc...)|
+||Graphics/UI Setting Presets (e.g. high graphics for screenshots, reduced settings for hunts/fates/eureka, hide UI elements, etc...)||
