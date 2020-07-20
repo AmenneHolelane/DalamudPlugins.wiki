@@ -12,7 +12,6 @@ These are plugin ideas that have been suggested by the community, but were not t
 ||Plugin that copies the last x messages to the clipboard|
 ||HUD layout autoswitcher based on weapon sheath|
 ||Optimal path overlay to a flag for the map (not automoving along it, just showing it)|
-||Range circle overlay around the player (Haplo might be working on this?)|
 ||WoW TRP|
 ||Plugin that allows you to adjust volume during cutscenes|
 ||Additional glamour plates|
