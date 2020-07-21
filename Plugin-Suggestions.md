@@ -4,10 +4,8 @@ These are plugin ideas that have been suggested by the community, but were not t
 - [Foreword](#foreword)
 - [Complete](#complete)
 - [New ideas and features](#new-ideas-and-features)
-
-
+- [Markdown sanity](#markdown-sanity)
 ***
-
 
 # Foreword
 Please look over each section before making a request to reduce duplicate entries.
@@ -48,4 +46,5 @@ If you have a request, append them to the table below. Copy the code below and r
 | @Felys    |               | Ability to save current waymark(s) in any zone, similar to Paisley Park.                                                            | Waymark Present Plugin    |          | :heavy_exclamation_mark:                                 | https://discordapp.com/channels/581875019861328007/685275026156683280/735224221298458745 |
 | @Memento#0001 |  | Configurable rings (like Pixel Perfect does) except around the players target. |||||
 
-
+# Markdown sanity
+Install [Markdown All in One](https://marketplace.visualstudio.com/items?itemName=yzhang.markdown-all-in-one) extension for [Visual Studio Code](https://code.visualstudio.com/) for easy markdown formatting and editing.
