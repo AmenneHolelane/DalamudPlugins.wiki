@@ -6,6 +6,9 @@ These are plugin ideas that have been suggested by the community, but were not t
 - [New ideas and features](#new-ideas-and-features)
 
 
+***
+
+
 # Foreword
 Please look over each section before making a request to reduce duplicate entries.
 
