@@ -46,5 +46,6 @@ If you have a request, append them to the table below. Copy the code below and r
 |           | Graphic/Sound | Graphical overlay like WoW WeakAura                                                                                                 |                           |          |                                                          |          |
 |           | Graphic/Sound | Plugin that puts a ring around summons that shows their radius before they have to move to you                                      | Pixel Perfect?            |          |                                                          |          |
 | @Felys    |               | Ability to save current waymark(s) in any zone, similar to Paisley Park.                                                            | Waymark Present Plugin    |          | :heavy_exclamation_mark:                                 | https://discordapp.com/channels/581875019861328007/685275026156683280/735224221298458745 |
+| @Memento#0001 |  | Configurable rings (like Pixel Perfect does) except around the players target. |||||
 
 
