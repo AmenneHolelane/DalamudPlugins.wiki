@@ -44,6 +44,7 @@ If you have a request, append them to the table below. Copy the code below and r
 |               | UI            | In-Game Browser of all the icons. When you click on the icon, it would paste the /micon to chat                                     |                           |          |                                                          |          |
 |               | UI            | gpose filters, outside of gpose                                                                                                     |                           |          |                                                          |          |
 |               | UI            | Graphics/UI Setting Presets (e.g. high graphics for screenshots, reduced settings for hunts/fates/eureka, hide UI elements, etc...) |                           |          |                                                          |          |
+| <@ipsumata#0001 |  | custom commands/aliases "`/h` could be assigned to actually mean `/macro 20 i` which contained `/tp The Lavender Beds` (or a tp alias)", potentially where `/h` just would execute `/tp The Lavender Beds` with no need for macros.  |||||
 
 # Markdown sanity
 Install [Markdown All in One](https://marketplace.visualstudio.com/items?itemName=yzhang.markdown-all-in-one) extension for [Visual Studio Code](https://code.visualstudio.com/) for easy markdown formatting and editing.
