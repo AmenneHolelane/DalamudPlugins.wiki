@@ -46,6 +46,7 @@ If you have a request, append them to the table below. Copy the code below and r
 |               | UI            | Graphics/UI Setting Presets (e.g. high graphics for screenshots, reduced settings for hunts/fates/eureka, hide UI elements, etc...) |                           |          |                                                          |          |
 | @ipsumata#0001 | Chat | custom commands/aliases. For example, the ability to set the command `/h` to mean and execute `/tp estate`. Could also be used in combination with MacroRecursion's `/macro` and execute a list of commands.   |||||
 | @BlueKitty#4454 | UI | Devil May Cry type (DPS or GCD Uptime) Style Meter   ||||https://discordapp.com/channels/581875019861328007/685275026156683280/735870884023238698|
+| @ipsumata#0001 | UI |  Plugin that logs when a character was last seen online on your friends list. ||||https://discordapp.com/channels/581875019861328007/685275026156683280/735966789946572931|
 
 # Markdown sanity
 Install [Markdown All in One](https://marketplace.visualstudio.com/items?itemName=yzhang.markdown-all-in-one) extension for [Visual Studio Code](https://code.visualstudio.com/) for easy markdown formatting and editing.
