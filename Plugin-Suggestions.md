@@ -56,7 +56,7 @@ If you have a request, append them to the table below. Copy the code below and r
 | @Chris.#3019 | UI| Show your character's current heading above their head. ||||https://discordapp.com/channels/581875019861328007/685275026156683280/740318840570773596|
 | @perchbird#2561 || Title screen cutscene disabler ||||https://discordapp.com/channels/581875019861328007/685275026156683280/740465181028777984|
 | @Azul#6969 | Utilities | Allow drag-and-drop macro movement, as opposed to copying and pasting. ||||https://discordapp.com/channels/581875019861328007/685275026156683280/740707691856396378|
-| @Choice#9687 | Utilities | Macro reorganization and sorting. ||||https://discordapp.com/channels/581875019861328007/685275026156683280/741180947214630952|
+| @Choice#9687 | Utilities | Macro reorganization and sorting. ||||https://discordapp.com/channels/581875019861328007/685275026156683280/741180947214630952 and https://discordapp.com/channels/581875019861328007/685275026156683280/741480343118544986|
 | @Jeryhn#1102 | UI | Customized nameplates with job icons and the like. ||||https://discordapp.com/channels/581875019861328007/685275026156683280/741438375411843125|
 
 
