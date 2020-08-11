@@ -44,20 +44,20 @@ If you have a request, append them to the table below. Copy the code below and r
 |               | UI            | In-Game Browser of all the icons. When you click on the icon, it would paste the /micon to chat                                     |                           |          |                                                          |          |
 |               | UI            | gpose filters, outside of gpose                                                                                                     |                           |          |                                                          |          |
 |               | UI            | Graphics/UI Setting Presets (e.g. high graphics for screenshots, reduced settings for hunts/fates/eureka, hide UI elements, etc...) |                           |          |                                                          |          |
-| @ipsumata#0001 | UI            | Save and lock UI positions with HUD layout																						  |                           |          |                                                          |          | https://discordapp.com/channels/581875019861328007/685275026156683280/738151962608140400
+| @ipsumata#0001 | UI            | Save and lock UI positions with HUD layout																						  |                           |          |                                                          |          | https://discord.com/channels/581875019861328007/685275026156683280/738151962608140400
 | @ipsumata#0001 | Chat | custom commands/aliases. For example, the ability to set the command `/h` to mean and execute `/tp estate`. Could also be used in combination with MacroRecursion's `/macro` and execute a list of commands.   |||||
 | @BlueKitty#4454 | UI | Devil May Cry type (DPS or GCD Uptime) Style Meter   ||||https://discord.com/channels/581875019861328007/685275026156683280/735870884023238698|
 | @ipsumata#0001 | UI |  Plugin that logs when a character was last seen online on your friends list. ||||https://discord.com/channels/581875019861328007/685275026156683280/735966789946572931|
-| @Det#8574 | UI | Chat TTS | Chat Extender |||https://discordapp.com/channels/581875019861328007/685275026156683280/736677246110007317|
-| @Hikarin#0208 | UI | Persistent gear condition and spiritbond overlay. ||||https://discordapp.com/channels/581875019861328007/685275026156683280/739109976794202112|
-| @Lumi#1690 || Autoplay and shuffle songs | Orchestrion Plugin |||https://discordapp.com/channels/581875019861328007/685275026156683280/739204555010473986|
-| @Aisu#0001 || Never play specified songs | Orchestrion Plugin |||https://discordapp.com/channels/581875019861328007/685275026156683280/739882477363134476|
-| @Cubear#2020 | Graphics | Render all characters and NPCs as Lalafells ||||https://discordapp.com/channels/581875019861328007/685275026156683280/740030424952209478|
-| @Chris.#3019 | UI| Show your character's current heading above their head. ||||https://discordapp.com/channels/581875019861328007/685275026156683280/740318840570773596|
-| @perchbird#2561 || Title screen cutscene disabler ||||https://discordapp.com/channels/581875019861328007/685275026156683280/740465181028777984|
-| @Azul#6969 | Utilities | Allow drag-and-drop macro movement, as opposed to copying and pasting. ||||https://discordapp.com/channels/581875019861328007/685275026156683280/740707691856396378|
-| @Choice#9687 | Utilities | Macro reorganization and sorting. ||||https://discordapp.com/channels/581875019861328007/685275026156683280/741180947214630952 and https://discordapp.com/channels/581875019861328007/685275026156683280/741480343118544986|
-| @Jeryhn#1102 | UI | Customized nameplates with job icons and the like. ||||https://discordapp.com/channels/581875019861328007/685275026156683280/741438375411843125|
+| @Det#8574 | UI | Chat TTS | Chat Extender |||https://discord.com/channels/581875019861328007/685275026156683280/736677246110007317|
+| @Hikarin#0208 | UI | Persistent gear condition and spiritbond overlay. ||||https://discord.com/channels/581875019861328007/685275026156683280/739109976794202112|
+| @Lumi#1690 || Autoplay and shuffle songs | Orchestrion Plugin |||https://discord.com/channels/581875019861328007/685275026156683280/739204555010473986|
+| @Aisu#0001 || Never play specified songs | Orchestrion Plugin |||https://discord.com/channels/581875019861328007/685275026156683280/739882477363134476|
+| @Cubear#2020 | Graphics | Render all characters and NPCs as Lalafells ||||https://discord.com/channels/581875019861328007/685275026156683280/740030424952209478|
+| @Chris.#3019 | UI| Show your character's current heading above their head. ||||https://discord.com/channels/581875019861328007/685275026156683280/740318840570773596|
+| @perchbird#2561 || Title screen cutscene disabler ||||https://discord.com/channels/581875019861328007/685275026156683280/740465181028777984|
+| @Azul#6969 | Utilities | Allow drag-and-drop macro movement, as opposed to copying and pasting. ||||https://discord.com/channels/581875019861328007/685275026156683280/740707691856396378|
+| @Choice#9687 | Utilities | Macro reorganization and sorting. ||||https://discord.com/channels/581875019861328007/685275026156683280/741180947214630952 and https://discord.com/channels/581875019861328007/685275026156683280/741480343118544986|
+| @Jeryhn#1102 | UI | Customized nameplates with job icons and the like. ||||https://discord.com/channels/581875019861328007/685275026156683280/741438375411843125|
 
 
 # Markdown sanity
