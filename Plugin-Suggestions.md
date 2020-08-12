@@ -58,7 +58,12 @@ If you have a request, append them to the table below. Copy the code below and r
 | @Azul#6969 | Utilities | Allow drag-and-drop macro movement, as opposed to copying and pasting. ||||https://discord.com/channels/581875019861328007/685275026156683280/740707691856396378|
 | @Choice#9687 | Utilities | Macro reorganization and sorting. ||||https://discord.com/channels/581875019861328007/685275026156683280/741180947214630952 and https://discord.com/channels/581875019861328007/685275026156683280/741480343118544986|
 | @Jeryhn#1102 | UI | Customized nameplates with job icons and the like. ||||https://discord.com/channels/581875019861328007/685275026156683280/741438375411843125|
-
+| @hiru#9397 || Ability to disable ambient noise particularly in cities (territory-specific volume controls?). ||||https://discordapp.com/channels/581875019861328007/685275026156683280/741669699632496701|
+| @Tataru#0001 || See who commended you (or not) after an instance. ||||https://discordapp.com/channels/581875019861328007/685275026156683280/741805699855679600|
+| @perchbird#2561 | Graphics | Disable black loading screen for seen cutscenes. ||||https://discordapp.com/channels/581875019861328007/685275026156683280/742139759400321115|
+| @Astraea#1024 | Graphic/Sound | Automatically mute/unmute audio during countdowns for clarity. | Countdown Plugin? |||https://discordapp.com/channels/581875019861328007/685275026156683280/742146048377487391|
+| @Sable#1297 || A plugin that whines at you when you've been playing for more than a set amount of time. ||||https://discordapp.com/channels/581875019861328007/685275026156683280/742281103502475364|
+| @Soey#0981 || Inverse VoidList (...HeavensList?). | VoidList |||https://discordapp.com/channels/581875019861328007/685275026156683280/742733135191605268|
 
 # Markdown sanity
 Install [Markdown All in One](https://marketplace.visualstudio.com/items?itemName=yzhang.markdown-all-in-one) extension for [Visual Studio Code](https://code.visualstudio.com/) for easy markdown formatting and editing.
