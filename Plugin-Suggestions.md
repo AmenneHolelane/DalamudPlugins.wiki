@@ -63,6 +63,15 @@ If you have a request, append them to the table below. Copy the code below and r
 | @Astraea#1024 | Graphic/Sound | Automatically mute/unmute audio during countdowns for clarity. | Countdown Plugin? |||https://discordapp.com/channels/581875019861328007/685275026156683280/742146048377487391|
 | @Sable#1297 || A plugin that whines at you when you've been playing for more than a set amount of time. ||||https://discordapp.com/channels/581875019861328007/685275026156683280/742281103502475364|
 | @Soey#0981 || Inverse VoidList (...HeavensList?). | VoidList |||https://discordapp.com/channels/581875019861328007/685275026156683280/742733135191605268|
+| @kimek#4190 | UI | Pixel marker on enemy target. | Pixel Perfect |||https://discordapp.com/channels/581875019861328007/685275026156683280/743202510327775344|
+| @cutestfox!#1959 | Utility | A plugin that would only be active within city-states and would equip Strider Boots/Hermes' Shoes upon pressing sprint... before activating sprint, then re-equipping your regular equipped shoes. ||||https://discordapp.com/channels/581875019861328007/685275026156683280/743488474283376660|
+| @pallero#0522 | UI | Enmity list ordered by actual enmity. ||||https://discordapp.com/channels/581875019861328007/685275026156683280/743541023648645141|
+| @lksaar#0522 | UI | Hotbar toggles on buff procs. ||||https://discordapp.com/channels/581875019861328007/685275026156683280/743621659252228157|
+| @AmenneHolelane#0069 || Auto /busy if you're targeted while teleporting. | Peeping Tom? |||https://discordapp.com/channels/581875019861328007/685275026156683280/743714117763858452|
+| @VariableVixen#7863 | Utility | Command that uses an item from your inventory, ideally with a random parameter to say, fire a random firework from a list. ||||https://discordapp.com/channels/581875019861328007/685275026156683280/743890074663387146|
+| @sky#2653 | UI | Similar to Muesli mod's nameplates, permanently display the colored star VFX above people, coded by role e.g. blue star for tank, green star for healer, red star for DPS. ||||https://discordapp.com/channels/581875019861328007/685275026156683280/743897760096452709|
+| @sky#2653 | Graphics | Increase depth box for shadows. ||||https://discordapp.com/channels/581875019861328007/685275026156683280/744021702383763486|
+| @Featherwitch#2306 | Graphics | Correct the first-person camera height for Lalafells (may as well do all characters based on model height at that point). ||||https://discordapp.com/channels/581875019861328007/685275026156683280/744276538014302228|
 
 # Markdown sanity
 Install [Markdown All in One](https://marketplace.visualstudio.com/items?itemName=yzhang.markdown-all-in-one) extension for [Visual Studio Code](https://code.visualstudio.com/) for easy markdown formatting and editing.
