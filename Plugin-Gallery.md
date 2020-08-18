@@ -124,6 +124,8 @@ A Dalamud plugin that allows volume control from anywhere, including gpose and c
 
 You can open the settings with `/soundsetterconfig` or `/ssconfig`
 
+![SoundSetter in action](https://cdn.discordapp.com/attachments/663675584844660736/745037613966295220/0.gif)
+
 ![SoundSetter config](https://puu.sh/Gj1Fo.png)
 
 ### Teleporter
