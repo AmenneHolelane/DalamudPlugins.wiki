@@ -72,6 +72,7 @@ If you have a request, append them to the table below. Copy the code below and r
 | @sky#2653 | UI | Similar to Muesli mod's nameplates, permanently display the colored star VFX above people, coded by role e.g. blue star for tank, green star for healer, red star for DPS. ||||https://discordapp.com/channels/581875019861328007/685275026156683280/743897760096452709|
 | @sky#2653 | Graphics | Increase depth box for shadows. ||||https://discordapp.com/channels/581875019861328007/685275026156683280/744021702383763486|
 | @Featherwitch#2306 | Graphics | Correct the first-person camera height for Lalafells (may as well do all characters based on model height at that point). ||||https://discordapp.com/channels/581875019861328007/685275026156683280/744276538014302228|
+| @Lumi#1690 | UI | Simple plugin that tells you the zone you are currently in. |||||
 
 # Markdown sanity
 Install [Markdown All in One](https://marketplace.visualstudio.com/items?itemName=yzhang.markdown-all-in-one) extension for [Visual Studio Code](https://code.visualstudio.com/) for easy markdown formatting and editing.
