@@ -23,6 +23,7 @@ Here are some of the XIV Launcher plugins, along with a quick view of the plugin
 | [Orchestrion Plugin](#orchestrion-plugin) | Adds a simple front-end for browsing and changing the in-game BGM. /porch to open | meli |
 | [OwO](#OwO) | This plugin uwu's your chat. | goat |
 | [Peeping Tom](#peeping-tom) | Shows who is or was targeting you. /ptom | ascclemens |
+| [penny pincher](#penny-pincher) | Copies 1 less than cheapest price to your clipboard when you click "compare prices". Amount subtracted is configurable via /penny delta | tesu |
 | [PingPlugin](#pingplugin) | A ping display plugin for Dalamud (Does not work with Mudfish FastConnect). | karashiiro |
 | [Pixel Perfect](#pixel-perfect) | Adds an indicator of your hitbox. | Haplo064 |
 | [Simple Counter](#simple-counter) | Simple counter with Mob-specific automation to increment a counter on kill (not instant) | Dark |
