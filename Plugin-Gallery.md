@@ -15,7 +15,7 @@ Here are some of the XIV Launcher plugins, along with a quick view of the plugin
 | [Globetrotter](!globetrotter) | Automatically shows where treasure maps are located. /pglobetrogger /tmap | ascclemens |
 | [HudSwap](!hudswap) | Automatically changes your HUD layout for you. /phudswap | ascclemens |
 | [Item Search Plugin](#item-search-plugin) | Search for items. Type /xlitem to open search window. | Caraxi |
-| [MacroRecursion](#macrorecursion) | Execute macros from macros. /macro ## [shared] [line] | Caraxi |
+| [MacroRecursion](#macrorecursion) | Execute macros from macros. /runmacro ## [shared] [line] | Caraxi |
 | [Market board](#market-board) | Browse the market board. /pmb to open. | fmauNeko |
 | [Mouseover Action](!mouseover-action) | This plugin allows for macro-like use of actions without any macro delay. | attick |
 | [NeatNoter](#neatnoter) | A note-taking plugin. | karashiiro |
@@ -61,20 +61,20 @@ You can view the map pin with `/tmap`
 ![Globetrotter settings](https://puu.sh/Gil8O.png)
 
 ### MacroRecursion
-Execute macros from macros. /macro <slot number> [shared] [line]
+Execute macros from macros. /runmacro <slot number> [shared] [line]
 
 There are no plugin settings. Do note that running a macro will cancel the current one. MacroRecursion is a fancy GOTO statement, not a way to run a macro and then return to where you were.
 
-To use MacroRecursion, add a `/macro` line to one of your macros.
+To use MacroRecursion, add a `/runmacro` line to one of your macros.
 * Slot Number - Which macro slot should be executed
 * S/Shared - whether this is an individual macro or one from the shared macros screen (optional)
-* Line - what line number the macro should execute from.
+* Line - what line number the macro should execute from. (optional)
 
 Example macro (Shared macro slot 83)
 ```
 /bread <wait.11>
 /bread motion <wait.11>
-/macro 83 shared 2
+/runmacro 83 shared 2
 ```
 
 ### Market board
