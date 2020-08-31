@@ -81,7 +81,7 @@ Example macro (Shared macro slot 83)
 Browse marketboard data from https://Universalis.app/ 
 
 Use `/pmb/` to open the display
-![Marketboard view screen](https://puu.sh/Gil9q.png)
+![Marketboard view screen](https://puu.sh/GnCpV.png)
 
 ### Mouseover Action
 This plugin allows for macro-like use of actions without any macro delay.
