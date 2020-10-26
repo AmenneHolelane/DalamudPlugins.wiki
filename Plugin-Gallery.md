@@ -86,6 +86,8 @@ Use `/pmb/` to open the display
 ### Mouseover Action
 This plugin allows for macro-like use of actions without any macro delay.
 
+https://youtu.be/pm4eCxD90gs
+
 You can open the settings with `/pmoaction`
 
 Action stacks can be configured for fine-grained control.
