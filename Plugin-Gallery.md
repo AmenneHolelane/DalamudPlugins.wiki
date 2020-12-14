@@ -26,6 +26,7 @@ Here are some of the XIV Launcher plugins, along with a quick view of the plugin
 | [penny pincher](#penny-pincher) | Copies 1 less than cheapest price to your clipboard when you click "compare prices". Amount subtracted is configurable via /penny delta | tesu |
 | [PingPlugin](#pingplugin) | A ping display plugin for Dalamud (Does not work with Mudfish FastConnect). | karashiiro |
 | [Pixel Perfect](#pixel-perfect) | Adds an indicator of your hitbox. | Haplo064 |
+| [PriceCheck](#pricecheck) | Quickly price check your items. | kalilistic |
 | [Simple Counter](#simple-counter) | Simple counter with Mob-specific automation to increment a counter on kill (not instant) | Dark |
 | [SlideCast](#slidecast) | Adds an indicator of when it's safe to move while casting | Haplo064 |
 | [SoundSetter](#soundsetter) | A Dalamud plugin that allows volume control from anywhere, including gpose and cutscenes. | kaeashiiro |
@@ -138,6 +139,13 @@ Adds an indicator of your hitbox.
 You can open the settings with `/pp`
 
 ![Pixel Perfect settings](https://puu.sh/GilfT.png)
+
+### PriceCheck
+Quickly price check your items.
+
+To check prices, hold your keybind and then hover over an item in your inventory or linked in chat. You can set your keybind (or disable it) in the PriceCheck settings. The prices are averages from Universalis and will not match any specific listings you see on the market board. You can use /pcheck to open the overlay and /pcheckconfig to open settings.
+
+![PriceCheck in action](https://i.imgur.com/hNtoNqa.png)
 
 ### SoundSetter
 A Dalamud plugin that allows volume control from anywhere, including gpose and cutscenes.
