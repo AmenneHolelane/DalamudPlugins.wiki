@@ -28,7 +28,7 @@ Under construction. Contact Memento#2104 if you have a preset you want to share 
 ## Eden's Promise: Eternity (Savage)
 ### Bilibili/Cross Lions
 ```json
-{"Name":"Eden's Promise Uptime EDITED","MapID":759,"A":{"X":0.0,"Y":75.0,"Z":-85.0,"ID":0,"Active":true},"B":{"X":10.0,"Y":75.0,"Z":-75.0,"ID":1,"Active":true},"C":{"X":0.0,"Y":75.0,"Z":-65.0,"ID":2,"Active":true},"D":{"X":-10.0,"Y":75.0,"Z":-75.0,"ID":3,"Active":true},"One":{"X":6.0,"Y":75.0,"Z":-81.0,"ID":4,"Active":true},"Two":{"X":6.0,"Y":75.0,"Z":-69.0,"ID":5,"Active":true},"Three":{"X":-6.0,"Y":75.0,"Z":-69.0,"ID":6,"Active":true},"Four":{"X":-6.0,"Y":75.0,"Z":-81.0,"ID":7,"Active":true}}
+{"Name":"Eden's Promise Uptime","MapID":759,"A":{"X":0.0,"Y":75.0,"Z":-85.0,"ID":0,"Active":true},"B":{"X":10.0,"Y":75.0,"Z":-75.0,"ID":1,"Active":true},"C":{"X":0.0,"Y":75.0,"Z":-65.0,"ID":2,"Active":true},"D":{"X":-10.0,"Y":75.0,"Z":-75.0,"ID":3,"Active":true},"One":{"X":6.0,"Y":75.0,"Z":-81.0,"ID":4,"Active":true},"Two":{"X":6.0,"Y":75.0,"Z":-69.0,"ID":5,"Active":true},"Three":{"X":-6.0,"Y":75.0,"Z":-69.0,"ID":6,"Active":true},"Four":{"X":-6.0,"Y":75.0,"Z":-81.0,"ID":7,"Active":true}}
 ```
 
 ![Note that the map for this zone is not centred properly.](https://i.imgur.com/rjsKnTx.png)
