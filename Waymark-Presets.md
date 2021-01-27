@@ -33,7 +33,7 @@ Under construction. Contact Memento#2104 if you have a preset you want to share 
 
 ![Note that the map for this zone is not centred properly.](https://i.imgur.com/rjsKnTx.png)
 
-# Shadowbringers' Extremes
+# Shadowbringers Extremes
 ## Castrum Marinum
 ### Cardinal/Intercardinal Markers
 ```json
