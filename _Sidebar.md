@@ -1,1 +1,0 @@
-[Eden's Promise (Savage)](https://github.com/goatcorp/DalamudPlugins/wiki/Waymark-Presets#edens-promise-savage)
