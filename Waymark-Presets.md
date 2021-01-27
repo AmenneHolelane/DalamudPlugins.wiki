@@ -41,3 +41,11 @@ Under construction. Contact Memento#2104 if you have a preset you want to share 
 ```
 
 ![](https://i.imgur.com/p5syPlm.png)
+
+## Seat of Sacrifice (Extreme)
+### Role Groups + Meteor Markers
+```json
+{"Name":"Standard","MapID":739,"A":{"X":90.0,"Y":0.0,"Z":85.0,"ID":0,"Active":true},"B":{"X":110.0,"Y":0.0,"Z":85.0,"ID":1,"Active":true},"C":{"X":110.0,"Y":0.0,"Z":115.0,"ID":2,"Active":true},"D":{"X":90.0,"Y":0.0,"Z":115.0,"ID":3,"Active":true},"One":{"X":100.0,"Y":0.0,"Z":94.0,"ID":4,"Active":true},"Two":{"X":105.0,"Y":0.0,"Z":104.0,"ID":5,"Active":true},"Three":{"X":95.0,"Y":0.0,"Z":104.0,"ID":6,"Active":true},"Four":{"X":0.0,"Y":0.0,"Z":0.0,"ID":7,"Active":false}}
+```
+
+![](https://i.imgur.com/p45ryHJ.png)
