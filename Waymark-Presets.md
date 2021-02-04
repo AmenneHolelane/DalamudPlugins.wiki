@@ -26,13 +26,22 @@ Under construction. Contact Memento#2104 if you have a preset you want to share 
 ![](https://i.imgur.com/gxfSLah.png)
 
 ## Eden's Promise: Eternity (Savage)
+Note that the map for this zone is not centred properly and waymarks look off.
 ### Bilibili/Cross Lions
+For the use with the following strat: https://docs.google.com/presentation/d/1ZlM-gHC_mKHS2NQ8Q-Yu2TNDPdvfIGS-_AcIeDC1XMU/edit#slide=id.ga84d10241e_1_18
 ```json
 {"Name":"Eden's Promise Uptime","MapID":759,"A":{"X":0.0,"Y":75.0,"Z":-85.0,"ID":0,"Active":true},"B":{"X":10.0,"Y":75.0,"Z":-75.0,"ID":1,"Active":true},"C":{"X":0.0,"Y":75.0,"Z":-65.0,"ID":2,"Active":true},"D":{"X":-10.0,"Y":75.0,"Z":-75.0,"ID":3,"Active":true},"One":{"X":6.0,"Y":75.0,"Z":-81.0,"ID":4,"Active":true},"Two":{"X":6.0,"Y":75.0,"Z":-69.0,"ID":5,"Active":true},"Three":{"X":-6.0,"Y":75.0,"Z":-69.0,"ID":6,"Active":true},"Four":{"X":-6.0,"Y":75.0,"Z":-81.0,"ID":7,"Active":true}}
 ```
 
 ![Note that the map for this zone is not centred properly.](https://i.imgur.com/rjsKnTx.png)
 
+### Line Strat
+
+```json
+{"Name":"Imported","MapID":759,"A":{"X":-0.188,"Y":75.0,"Z":-93.748,"ID":0,"Active":true},"B":{"X":18.887,"Y":75.0,"Z":-74.751,"ID":1,"Active":true},"C":{"X":-0.079,"Y":75.0,"Z":-55.359,"ID":2,"Active":true},"D":{"X":-19.088,"Y":75.0,"Z":-75.272,"ID":3,"Active":true},"One":{"X":0.184,"Y":75.0,"Z":-84.14,"ID":4,"Active":true},"Two":{"X":0.036,"Y":75.0,"Z":-78.772,"ID":5,"Active":true},"Three":{"X":-0.068,"Y":75.0,"Z":-71.663,"ID":6,"Active":true},"Four":{"X":-0.013,"Y":75.0,"Z":-65.432,"ID":7,"Active":true}}
+```
+
+![](https://i.imgur.com/nE0ja1N.png)
 # Shadowbringers Extremes
 ## Castrum Marinum
 ### Cardinal/Intercardinal Markers
