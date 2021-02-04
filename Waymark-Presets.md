@@ -26,7 +26,7 @@ Under construction. Contact Memento#2104 if you have a preset you want to share 
 ![](https://i.imgur.com/gxfSLah.png)
 
 ## Eden's Promise: Eternity (Savage)
-Note that the map for this zone is not centred properly and waymarks look off.
+Note that the map for this zone is not centred properly and waymarks look off in the plugin map view.
 ### Bilibili/Cross Lions
 For the use with the following strat: https://docs.google.com/presentation/d/1ZlM-gHC_mKHS2NQ8Q-Yu2TNDPdvfIGS-_AcIeDC1XMU/edit#slide=id.ga84d10241e_1_18
 ```json
