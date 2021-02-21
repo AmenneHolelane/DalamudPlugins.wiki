@@ -26,6 +26,7 @@ Here are some of the XIV Launcher plugins, along with a quick view of the plugin
 | [penny pincher](#penny-pincher) | Copies 1 less than cheapest price to your clipboard when you click "compare prices". Amount subtracted is configurable via /penny delta | tesu |
 | [PingPlugin](#pingplugin) | A ping display plugin for Dalamud (Does not work with Mudfish FastConnect). | karashiiro |
 | [Pixel Perfect](#pixel-perfect) | Adds an indicator of your hitbox. | Haplo064 |
+| [PlayerTrack](#playertrack) | Keep track of players you meet. | kalilistic |
 | [PriceCheck](#pricecheck) | Quickly price check your items. | kalilistic |
 | [Simple Counter](#simple-counter) | Simple counter with Mob-specific automation to increment a counter on kill (not instant) | Dark |
 | [SlideCast](#slidecast) | Adds an indicator of when it's safe to move while casting | Haplo064 |
@@ -139,6 +140,13 @@ Adds an indicator of your hitbox.
 You can open the settings with `/pp`
 
 ![Pixel Perfect settings](https://puu.sh/GilfT.png)
+
+### PlayerTrack
+Keep track of players you meet
+
+PlayerTrack helps you keep a record of who you meet and the content you played together. By default, this is instanced content only - but you can expand or restrict this in settings. You can see all the details on a player by clicking on their name in the overlay. Here you can also record notes and set a personalized icon/color. PlayerTrack uses Lodestone to keep the data updated (e.g. world transfers). If this happens, you'll see an indicator next to their home world and can mouse-over to see their previous residence.
+
+![PlayerTrack in action](https://github.com/kalilistic/PlayerTrack/blob/master/assets/preview.png)
 
 ### PriceCheck
 Quickly price check your items.
