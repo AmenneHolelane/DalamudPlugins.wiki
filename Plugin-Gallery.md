@@ -5,8 +5,8 @@ Here are some of the XIV Launcher plugins, along with a quick view of the plugin
 | Name	| Description	| Author	|
 |-------|---------------|-----------|
 | [Accurate CountDown](#accurate-countdown) | Shows the current countdown time. | Haplo064 |
-| [Browser Host](#browser-host) | Recieve a notification when a duty roulette is in need of a role. /pbonus to setup | Caraxi |
-| [Aether Sense (18+)](#aether-sense) | Elevate your gaming experience to gaming euphoria with integrated adult intimate hardware. Requires a Buttplug.io library server, such as Intiface Desktop: https://intiface.com/desktop/ | Ms.Tress |
+| [Adventurer in Need](#adventurer-in-need) | Recieve a notification when a duty roulette is in need of a role. /pbonus to setup | Caraxi |
+| [Aether Sense (18+)](#aether-sense-18) | Elevate your gaming experience to gaming euphoria with integrated adult intimate hardware. Requires a Buttplug.io library server, such as Intiface Desktop: https://intiface.com/desktop/ | Ms.Tress |
 | [Better Party Finder](#better-party-finder) | Filter the party finder better.<br><br>All vanilla filtering is available, plus:<br><br>\- Create filter presets to easily switch between<br>\- Whitelist/blacklist specific duties and categories<br>\- Add character names to hide PFs from<br>\- Remove PFs above maximum item level<br>\- Filter on item level range<br>\- Filter on multiple jobs and slots (ex. MCH + GNB available) | ascclemens |
 | [Browser Host](#browser-host) | Dalamud plugin for in-game browser rendering. Think OverlayPlugin, but it's in the game itself.<br>Use the settings button below or the '/bh config' command to configure. | ackwell |
 | [Character Data Sync](#character-data-sync) | This plugin allows you to use your character data from your main character on all others. | goat |
@@ -67,6 +67,16 @@ Here are some of the XIV Launcher plugins, along with a quick view of the plugin
 | [XIV Combo](#xiv-combo) | This plugin condenses combos and mutually exclusive abilities onto a single button. /pcombo to open menu | attick |
 | [XIVChat Server](#xivchat-server) | XIVChat is a suite of software allowing you to use FFXIV's chat from<br>different devices. This is the server component required to do so.<br><br>For information about clients to use with this server, see the website. | ascclemens |
 
+### Accurate CountDown
+
+### Adventurer in Need
+
+### Aether Sense (18+)
+
+### Better Party Finder
+
+### Browser Host
+
 ### Character Sync Config
 This plugin allows you to use your character data from your main character on all others.
 
@@ -76,6 +86,19 @@ To set up, login to the character you want to designate as the default character
 
 ![Character Sync Config settings screen](https://puu.sh/Gil8c.png)
 
+### Chat Bubbles
+
+### Chat Extender
+This plugin is dead as of 5.3. Work is being done to split it into separate plugins, like [Chat Bubbles](#chat-bubbles)
+
+### ChatCoordinates
+
+### Damage Info Plugin
+
+### DeepDungeonDex
+
+### DeepDungeonDex
+
 ### Discord Rich Presence
 This plugin allows you to configure Discord Rich Presence options while playing FFXIV.
 
@@ -84,6 +107,14 @@ You can open the settings with `/prp` in game
 ![Rich Presence screenshot](https://puu.sh/GimhR.png)
 ![Discord Rich Presence settings screen](https://puu.sh/Gil8x.png)
 
+### Expanded Search Info
+
+### Fantasy Player
+
+### FPS Plugin
+
+### GatherBuddy
+
 ### Globetrotter
 Automatically shows where treasure maps are located. 
 
@@ -91,6 +122,25 @@ Can be configured with `/pglobetrogger`
 You can view the map pin with `/tmap`
 
 ![Globetrotter settings](https://puu.sh/Gil8O.png)
+
+### Good Memory
+
+### Hey Dalamud!
+
+### Housemate
+
+### Housemate
+
+### HUD Manager
+
+### HudSwap
+**DEPRECATED** You should use [HUD Manager](#hude-manager) now, which replaces this.
+
+### Item Search Plugin
+
+### JobIcons
+
+### Kapture
 
 ### MacroRecursion
 Execute macros from macros. /runmacro <slot number> [shared] [line]
@@ -108,6 +158,8 @@ Example macro (Shared macro slot 83)
 /bread motion <wait.11>
 /runmacro 83 shared 2
 ```
+
+### MapLinker
 
 ### Market board
 Browse marketboard data from https://Universalis.app/ 
@@ -135,18 +187,26 @@ You can open and close the plugin with `/notebook`
 
 Click on "New Note" to make a new note. You can click on existing entries to open them again. Automatic backups/exports can be configured in the settings section.
 ![Neatnoter interface](https://puu.sh/Gilbv.png)
+
 ### NoSoliciting
 Hides RMT in chat and the party finder.
 
 You can open the settings with `/prmt`
 
 ![NoSoliciting advanced settings](https://puu.sh/Gilcr.png)
+
+### Oops, All Lalafells
+
 ### Orchestrion plugin
 Adds a simple front-end for browsing and changing the in-game BGM.
 
 You can open the plugin with `/porch`
 
 ![Orchestrion plugin settings](https://puu.sh/Gildr.png)
+
+### OwO
+
+### PaissaHouse
 
 ### Peeping Tom
 Shows who is or was targeting you. 
@@ -155,7 +215,9 @@ You can open the settings with `/ptom`
 
 ![Peepting Tom settings](https://puu.sh/GildQ.png)
 
-### Pingplugin
+### Penny Pincher
+
+### PingPlugin
 A ping display plugin for Dalamud `(Does not work with Mudfish FastConnect).`
 
 You can open the settings with `/pingconfig`
@@ -178,12 +240,25 @@ PlayerTrack helps you keep a record of who you meet and the content you played t
 
 ![PlayerTrack in action](https://github.com/kalilistic/PlayerTrack/blob/master/assets/preview.png)
 
+### PrefPro
+
+
 ### PriceCheck
 Quickly price check your items.
 
 To check prices, hold your keybind and then hover over an item in your inventory or linked in chat. You can set your keybind (or disable it) in the PriceCheck settings. The prices are averages from Universalis and will not match any specific listings you see on the market board. You can use /pcheck to open the overlay and /pcheckconfig to open settings.
 
 ![PriceCheck in action](https://i.imgur.com/hNtoNqa.png)
+
+### QoL Bar
+
+### Remind Me
+
+### Simple Tweaks
+
+### SlideCast
+
+### Sonar
 
 ### SoundSetter
 A Dalamud plugin that allows volume control from anywhere, including gpose and cutscenes.
@@ -201,12 +276,25 @@ You can use the plugin with `/tp <name>`
 You can open the settings with `/tp config`
 
 ![Teleporter plugin settings](https://puu.sh/Gilgb.png)
+
+### TextToTalk
+
+### Title Edit
+
+### Tourist
+
+### VFXEditor
+
+### Visibility
+
 ### Voidlist
-Completely removes chosen players from your game, out side of instanced duties. Their character will not render on your screen and their chat will not show up in the chat log. Player must be logged in and you must be able to select them to void them. Completely separate from the in-game blacklist feature.
+Please use [Visibility](#visibility) instead. This plugin has been discontinued and is probably broken.
 
-You can open the settings with `/void`
+### Waymark Preset Plugin
 
-![Voidlist plugin settings](https://puu.sh/GilgN.png)
+### Where’s WOLdo
+
+### Window Title Changer
 
 ### XIV Combo
 This plugin condenses combos and mutually exclusive abilities onto a single button.
@@ -214,6 +302,10 @@ This plugin condenses combos and mutually exclusive abilities onto a single butt
 You can open the settings with `/pcombo`
 
 ![XIV Combo plugin settings](https://puu.sh/GilhO.png)
+
+### XIVChat Server
+
+
 
 ----
 Don't see a plugin listed here? Have an update or more information to add? Feed free to add to this page!
