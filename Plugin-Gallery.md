@@ -84,7 +84,7 @@ You can open the settigns with `/pcharsync`
 
 To set up, login to the character you want to designate as the default character to copy configuration from. You can select which settings you'd like to sync. The plugin will also show your current character's directory information, if you'd like to manually sync or backup files.
 
-![Character Sync Config settings screen](https://puu.sh/Gil8c.png)
+![Character Sync Config settings screen](/images/Plugin-Gallery/gil8c.png)
 
 ### Chat Bubbles
 
@@ -104,8 +104,8 @@ This plugin allows you to configure Discord Rich Presence options while playing 
 
 You can open the settings with `/prp` in game
 
-![Rich Presence screenshot](https://puu.sh/GimhR.png)
-![Discord Rich Presence settings screen](https://puu.sh/Gil8x.png)
+![Rich Presence screenshot](/images/Plugin-Gallery/GimhR.png)
+![Discord Rich Presence settings screen](/images/Plugin-Gallery/Gil8x.png)
 
 ### Expanded Search Info
 
@@ -116,12 +116,12 @@ You can open the settings with `/prp` in game
 ### GatherBuddy
 
 ### Globetrotter
-Automatically shows where treasure maps are located. 
+Automatically shows where treasure maps are located.
 
-Can be configured with `/pglobetrogger` 
+Can be configured with `/pglobetrogger`
 You can view the map pin with `/tmap`
 
-![Globetrotter settings](https://puu.sh/Gil8O.png)
+![Globetrotter settings](/images/Plugin-Gallery/Gil8O.png)
 
 ### Good Memory
 
@@ -162,10 +162,10 @@ Example macro (Shared macro slot 83)
 ### MapLinker
 
 ### Market board
-Browse marketboard data from https://Universalis.app/ 
+Browse marketboard data from https://Universalis.app/
 
 Use `/pmb/` to open the display
-![Marketboard view screen](https://puu.sh/GnCpV.png)
+![Marketboard view screen](/images/Plugin-Gallery/GnCpV.png)
 
 ### Mouseover Action
 This plugin allows for macro-like use of actions without any macro delay.
@@ -175,10 +175,10 @@ https://youtu.be/pm4eCxD90gs
 You can open the settings with `/pmoaction`
 
 Action stacks can be configured for fine-grained control.
-![Mouseover settings action stacks](https://puu.sh/Gila6.png)
+![Mouseover settings action stacks](/images/Plugin-Gallery/Gila6.png)
 
 There are also the classic configuration settings
-![Mouseover classic settings](https://puu.sh/Gilap.png)
+![Mouseover classic settings](/images/Plugin-Gallery/Gilap.png)
 
 ### Neatnoter
 A note-taking plugin.
@@ -186,14 +186,14 @@ A note-taking plugin.
 You can open and close the plugin with `/notebook`
 
 Click on "New Note" to make a new note. You can click on existing entries to open them again. Automatic backups/exports can be configured in the settings section.
-![Neatnoter interface](https://puu.sh/Gilbv.png)
+![Neatnoter interface](/images/Plugin-Gallery/Gilbv.png)
 
 ### NoSoliciting
 Hides RMT in chat and the party finder.
 
 You can open the settings with `/prmt`
 
-![NoSoliciting advanced settings](https://puu.sh/Gilcr.png)
+![NoSoliciting advanced settings](/images/Plugin-Gallery/Gilcr.png)
 
 ### Oops, All Lalafells
 
@@ -202,18 +202,18 @@ Adds a simple front-end for browsing and changing the in-game BGM.
 
 You can open the plugin with `/porch`
 
-![Orchestrion plugin settings](https://puu.sh/Gildr.png)
+![Orchestrion plugin settings](/images/Plugin-Gallery/Gildr.png)
 
 ### OwO
 
 ### PaissaHouse
 
 ### Peeping Tom
-Shows who is or was targeting you. 
+Shows who is or was targeting you.
 
 You can open the settings with `/ptom`
 
-![Peepting Tom settings](https://puu.sh/GildQ.png)
+![Peepting Tom settings](/images/Plugin-Gallery/GildQ.png)
 
 ### Penny Pincher
 
@@ -224,21 +224,21 @@ You can open the settings with `/pingconfig`
 You can hide/show the plugin with `/ping`
 You can hide/show a ping graph with `/pinggraph`
 
-![Ping plugin settings](https://puu.sh/Gilee.png)
+![Ping plugin settings](/images/Plugin-Gallery/Gilee.png)
 
 ### Pixel Perfect
 Adds an indicator of your hitbox.
 
 You can open the settings with `/pp`
 
-![Pixel Perfect settings](https://puu.sh/GilfT.png)
+![Pixel Perfect settings](/images/Plugin-Gallery/GilfT.png)
 
 ### PlayerTrack
 Keep track of players you meet
 
 PlayerTrack helps you keep a record of who you meet and the content you played together. By default, this is instanced content only - but you can expand or restrict this in settings. You can see all the details on a player by clicking on their name in the overlay. Here you can also record notes and set a personalized icon/color. PlayerTrack uses Lodestone to keep the data updated (e.g. world transfers). If this happens, you'll see an indicator next to their home world and can mouse-over to see their previous residence.
 
-![PlayerTrack in action](https://github.com/kalilistic/PlayerTrack/blob/master/assets/preview.png)
+![PlayerTrack in action](/images/Plugin-Gallery/preview.png)
 
 ### PrefPro
 
@@ -248,7 +248,7 @@ Quickly price check your items.
 
 To check prices, hold your keybind and then hover over an item in your inventory or linked in chat. You can set your keybind (or disable it) in the PriceCheck settings. The prices are averages from Universalis and will not match any specific listings you see on the market board. You can use /pcheck to open the overlay and /pcheckconfig to open settings.
 
-![PriceCheck in action](https://i.imgur.com/hNtoNqa.png)
+![PriceCheck in action](/images/Plugin-Gallery/hNtoNqa.png)
 
 ### QoL Bar
 
@@ -265,9 +265,9 @@ A Dalamud plugin that allows volume control from anywhere, including gpose and c
 
 You can open the settings with `/soundsetterconfig` or `/ssconfig`
 
-[SoundSetter in action](https://puu.sh/Gj1T2.gif)
+[SoundSetter in action](/images/Plugin-Gallery/ss.gif)
 
-![SoundSetter config](https://puu.sh/Gj1Fo.png)
+![SoundSetter config](/images/Plugin-Gallery/Gj1Fo.png)
 
 ### Teleporter
 Chat Commands for teleporting to Aetherytes. /tp or /tpt for help
@@ -275,7 +275,7 @@ Chat Commands for teleporting to Aetherytes. /tp or /tpt for help
 You can use the plugin with `/tp <name>`
 You can open the settings with `/tp config`
 
-![Teleporter plugin settings](https://puu.sh/Gilgb.png)
+![Teleporter plugin settings](/images/Plugin-Gallery/Gilgb.png)
 
 ### TextToTalk
 
@@ -301,7 +301,7 @@ This plugin condenses combos and mutually exclusive abilities onto a single butt
 
 You can open the settings with `/pcombo`
 
-![XIV Combo plugin settings](https://puu.sh/GilhO.png)
+![XIV Combo plugin settings](/images/Plugin-Gallery/GilhO.png)
 
 ### XIVChat Server
 
