@@ -84,7 +84,7 @@ You can open the settigns with `/pcharsync`
 
 To set up, login to the character you want to designate as the default character to copy configuration from. You can select which settings you'd like to sync. The plugin will also show your current character's directory information, if you'd like to manually sync or backup files.
 
-![Character Sync Config settings screen](images/Plugin-Gallery/Gil8c.png)
+![Character Sync Config settings screen](images/Plugin-Gallery/gil8c.png)
 
 ### Chat Bubbles
 
@@ -104,7 +104,7 @@ This plugin allows you to configure Discord Rich Presence options while playing 
 
 You can open the settings with `/prp` in game
 
-![Rich Presence screenshot](images/Plugin-Gallery/GimhR.png)
+![Rich Presence screenshot](/images/Plugin-Gallery/GimhR.png)
 ![Discord Rich Presence settings screen](/images/Plugin-Gallery/Gil8x.png)
 
 ### Expanded Search Info
