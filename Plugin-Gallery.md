@@ -104,7 +104,7 @@ This plugin allows you to configure Discord Rich Presence options while playing 
 
 You can open the settings with `/prp` in game
 
-![Rich Presence screenshot](wiki/images/Plugin-Gallery/GimhR.png)
+![Rich Presence screenshot](images/Plugin-Gallery/GimhR.png)
 ![Discord Rich Presence settings screen](/images/Plugin-Gallery/Gil8x.png)
 
 ### Expanded Search Info
