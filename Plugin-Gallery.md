@@ -84,7 +84,7 @@ You can open the settigns with `/pcharsync`
 
 To set up, login to the character you want to designate as the default character to copy configuration from. You can select which settings you'd like to sync. The plugin will also show your current character's directory information, if you'd like to manually sync or backup files.
 
-![Character Sync Config settings screen](DalamudPlugins/images/Plugin-Gallery/gil8c.png)
+![Character Sync Config settings screen](DalamudPlugins/wiki/images/Plugin-Gallery/gil8c.png)
 
 ### Chat Bubbles
 
